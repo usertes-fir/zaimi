@@ -109,6 +109,18 @@
             margin-bottom: .5rem;
         }
 
+        .feature-icon-badge {
+            display: inline-block;
+            font-size: .8rem;
+            font-weight: 700;
+            letter-spacing: .05em;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            border-radius: 6px;
+            padding: .15rem .5rem;
+            margin-bottom: .5rem;
+        }
+
         .feature-title {
             font-weight: 600;
             font-size: .95rem;
@@ -309,7 +321,7 @@
             <div class="feature-desc">Всего 5 букв — легко запомнить и набрать</div>
         </div>
         <div class="feature">
-            <div class="feature-icon">&#127470;&#127487;</div>
+            <div class="feature-icon-badge">.KZ</div>
             <div class="feature-title">Зона .kz</div>
             <div class="feature-desc">Национальный домен Казахстана — доверие аудитории</div>
         </div>
@@ -327,7 +339,7 @@
 
     <div class="cta-group">
         <button class="btn btn-primary" onclick="openModal()">Связаться с владельцем</button>
-        <a class="btn btn-secondary" href="https://wa.me/77085452254" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-secondary" href="mailto:kaldybayev00@gmail.com">Написать на почту</a>
     </div>
 
     <p class="price-hint">Цена обсуждается индивидуально. Возможен торг.</p>
@@ -344,7 +356,6 @@
 
         <div class="contact-links">
             <a href="mailto:kaldybayev00@gmail.com">&#9993; Email</a>
-            <a href="https://wa.me/77085452254" target="_blank" rel="noopener">&#128172; WhatsApp</a>
         </div>
     </div>
 </div>
@@ -363,6 +374,12 @@
         if (e.key === 'Escape') closeModal();
     });
 </script>
+
+<!-- Vercel Web Analytics -->
+<script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 
 </body>
 </html>
